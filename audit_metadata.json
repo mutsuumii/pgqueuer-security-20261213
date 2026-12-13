@@ -1,0 +1,180 @@
+{
+  "source_repo": "janbjorge/pgqueuer",
+  "source_url": "https://github.com/janbjorge/pgqueuer",
+  "audit_date": "2026-12-13T09:43:16.396501",
+  "scanner_version": "1.3.0",
+  "findings_count": 21,
+  "severity_breakdown": {
+    "CRITICAL": 21
+  },
+  "findings": [
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "test/test_schema_support.py",
+      "line": 56
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "test/test_schema_support.py",
+      "line": 57
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "test/test_schema_support.py",
+      "line": 193
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "test/test_query_plan_regression.py",
+      "line": 71
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "test/test_query_plan_regression.py",
+      "line": 90
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "test/test_query_plan_regression.py",
+      "line": 98
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "test/test_query_plan_regression.py",
+      "line": 173
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "test/test_query_plan_regression.py",
+      "line": 193
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "test/test_query_plan_regression.py",
+      "line": 264
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "test/test_query_plan_regression.py",
+      "line": 270
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "test/test_query_plan_regression.py",
+      "line": 305
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "test/test_query_plan_regression.py",
+      "line": 378
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "test/test_query_plan_regression.py",
+      "line": 424
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "test/test_query_plan_regression.py",
+      "line": 577
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "test/test_schema_id_widen.py",
+      "line": 15
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "test/test_durability.py",
+      "line": 24
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "test/test_durability.py",
+      "line": 47
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "tools/dequeue_plan.py",
+      "line": 95
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "tools/dequeue_plan.py",
+      "line": 97
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "tools/dequeue_plan.py",
+      "line": 144
+    },
+    {
+      "id": "PY-SQLI-001",
+      "name": "SQL injection via string formatting",
+      "severity": "CRITICAL",
+      "cwe": "CWE-89",
+      "file": "tools/dequeue_plan.py",
+      "line": 157
+    }
+  ]
+}
